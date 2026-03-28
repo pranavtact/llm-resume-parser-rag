@@ -1,0 +1,67 @@
+JESSICA MARTINEZ
+jessica.martinez@email.com | (555) 789-0123 | linkedin.com/in/jessicamartinez
+
+PROFESSIONAL SUMMARY
+QA Engineer and Test Automation specialist with 6+ years of experience building comprehensive testing frameworks and leading quality assurance initiatives. Expert in Python, JavaScript, and multiple testing tools. Passionate about test automation, continuous integration, and product reliability.
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript, Java, SQL, Bash
+Test Automation: Selenium, Cypress, Playwright, Python pytest
+Testing Tools: JIRA, TestRail, Jenkins, GitHub Actions
+Performance: JMeter, Lighthouse, LoadRunner, WebPageTest
+API Testing: Postman, REST Assured, PyTest-requests
+Frameworks: pytest, unittest, Cucumber/Gherkin, Robot Framework
+Monitoring: Grafana, DataDog, New Relic, CloudWatch
+Databases: PostgreSQL, MongoDB, MySQL
+
+PROFESSIONAL EXPERIENCE
+
+Senior QA Engineer | QualityFirst Inc. | Apr 2021 - Present
+- Led transition from manual to automated testing, reducing QA cycle time by 50%
+- Built comprehensive test automation framework using Selenium and Python pytest
+- Implemented CI/CD pipeline integration for automated tests, achieving 95% passing rate
+- Mentored 4 junior QA engineers in test automation best practices
+- Created performance testing suite using JMeter reducing infrastructure costs by 30%
+
+QA Engineer | TestTech Solutions | Jun 2019 - Mar 2021
+- Developed end-to-end test automation framework for web application using Selenium and Python
+- Created API testing suite using Postman and Python (requests library)
+- Implemented mobile app testing using Appium supporting iOS and Android
+- Collaborated with developers to improve test coverage from 40% to 85%
+- Built custom Python utilities for test data management
+
+Quality Assurance Associate | SoftCheck Corp | Aug 2018 - May 2019
+- Performed manual testing and regression testing
+- Created detailed test cases and test plans
+- Logged and tracked bugs using JIRA
+- Assisted seniors with test automation scripting
+
+EDUCATION
+Bachelor of Science in Computer Science
+Tech Institute | Graduated: May 2018 | GPA: 3.7/4.0
+
+CERTIFICATIONS
+- ISTQB Certified Tester (2020)
+- Selenium Certified Professional (2021)
+- AWS Certified Cloud Practitioner (2022)
+
+ACHIEVEMENTS
+- Recognized as "QA Engineer of the Year" (2023)
+- Published guide on "Python for QA Automation" (Medium)
+- Speaker at QA Days Conference 2023
+- Open source contributor to Selenium project
+
+PROJECTS
+- Web Application Test Automation: 500+ automated test cases achieving 98% coverage
+- Mobile App Testing: Cross-platform testing framework for iOS/Android apps
+- API Testing Suite: Comprehensive REST API testing with 50+ endpoints
+- Performance Testing: Load testing leading to 40% database optimization
+
+SKILLS HIGHLIGHTS
+- Test Automation Framework Design
+- CI/CD Pipeline Integration
+- Performance Testing & Optimization
+- Mobile App Testing (iOS/Android)
+- API Testing & Validation
+- Test Data Management
+- Agile/Scrum Environment

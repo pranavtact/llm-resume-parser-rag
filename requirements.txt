@@ -1,0 +1,17 @@
+# Core Dependencies
+python-dotenv>=1.0.0
+
+# LLM API Clients
+openai>=1.0.0
+anthropic>=0.7.0
+
+# File handling
+PyPDF2>=3.0.0
+python-docx>=0.8.11
+
+# Optional: For better formatting
+prettytable>=3.8.0
+colorama>=0.4.6
+
+# Gemini
+google-genai

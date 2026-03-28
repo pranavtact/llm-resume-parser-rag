@@ -1,0 +1,56 @@
+MICHAEL CHEN
+michael.chen@email.com | (555) 456-7890 | linkedin.com/in/michaelchen
+
+PROFESSIONAL SUMMARY
+DevOps and Infrastructure Engineer with 7 years of experience designing and maintaining cloud infrastructure. Expertise in containerization, orchestration, and automation. Passionate about infrastructure-as-code and reliability engineering.
+
+TECHNICAL SKILLS
+Cloud Platforms: AWS, Google Cloud, Azure, DigitalOcean
+Container & Orchestration: Docker, Kubernetes, OpenShift
+Configuration Management: Ansible, Terraform, CloudFormation
+Monitoring & Logging: Prometheus, Grafana, ELK Stack, Datadog
+CI/CD: Jenkins, GitLab CI/CD, GitHub Actions
+Programming: Python, Bash, Go, YAML
+Databases: PostgreSQL, MySQL, MongoDB
+IaC Tools: Terraform, Helm, Kustomize
+
+PROFESSIONAL EXPERIENCE
+
+Senior DevOps Engineer | CloudSystems Inc. | Mar 2020 - Present
+- Designed and implemented Kubernetes cluster supporting 500+ microservices in production
+- Reduced infrastructure costs by 35% through cloud optimization and auto-scaling policies
+- Implemented comprehensive monitoring using Prometheus and Grafana with 99.99% uptime SLA
+- Automated infrastructure provisioning using Terraform, reducing deployment time from 4 hours to 15 minutes
+- Led team of 2 junior DevOps engineers on infrastructure improvements
+
+DevOps Engineer | WebScale Ltd. | Jan 2018 - Feb 2020
+- Deployed and managed Docker containers across AWS ECS and Kubernetes clusters
+- Created CI/CD pipelines using GitLab CI reducing release cycle from 2 weeks to daily
+- Implemented centralized logging with ELK Stack processing 1M+ logs daily
+- Developed Ansible playbooks for server provisioning and configuration management
+- Mentored on Python scripting for infrastructure automation
+
+Systems Administrator | TechServices Corp | Jun 2016 - Dec 2017
+- Managed Linux servers and networking infrastructure
+- Implemented backup and disaster recovery strategies
+- Scripted operational tasks using Bash and Python
+- Provided technical support for development teams
+
+EDUCATION
+Bachelor of Science in Computer Science
+Tech University | Graduated: May 2016
+
+CERTIFICATIONS
+- Kubernetes (CKAD - Certified Kubernetes Application Developer) 2021
+- AWS Solutions Architect Professional 2022
+- HashiCorp Certified: Terraform Associate 2021
+
+ACHIEVEMENTS
+- Reduced Mean Time to Recovery (MTTR) by 60% through automation
+- Spoke at DevOps Days Conference 2022 on Infrastructure as Code
+- Built disaster recovery solution achieving RTO < 1 hour, RPO < 5 minutes
+
+PROJECTS
+- Migrated monolithic application to microservices on Kubernetes (200+ services)
+- Implemented GitOps workflow using ArgoCD and Helm
+- Built multi-region infrastructure with disaster recovery capabilities

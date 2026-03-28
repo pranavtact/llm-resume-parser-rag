@@ -1,0 +1,66 @@
+DAVID PARK
+david.park@email.com | (555) 654-3210 | linkedin.com/in/davidpark
+
+PROFESSIONAL SUMMARY
+Software Architect with 10+ years of experience designing large-scale distributed systems. Expertise in system design, architecture patterns, and technical leadership. Track record of leading high-performing engineering teams and mentoring junior developers.
+
+TECHNICAL SKILLS
+Languages: Java, Python, Go, Scala, C++
+Architecture: Microservices, Event-Driven, CQRS, Distributed Systems
+Frameworks: Spring Boot, Kafka, Spark, gRPC, Protobuf
+Databases: PostgreSQL, Cassandra, DynamoDB, Elasticsearch
+Cloud: AWS (architect-level), GCP, OpenShift
+Messaging: RabbitMQ, Kafka, AWS SQS/SNS
+Tools: Maven, Gradle, Docker, Kubernetes, Helm, Prometheus
+
+PROFESSIONAL EXPERIENCE
+
+Principal Software Architect | EnterpriseSoft Inc. | May 2020 - Present
+- Architected microservices platform supporting 1M+ concurrent users across global regions
+- Led architectural migration from monolith to event-driven architecture, improving scalability 10x
+- Designed fault-tolerant distributed system with 99.999% uptime SLA
+- Mentored team of 12 engineers in system design and architectural best practices
+- Established architecture review board and design patterns documentation
+
+Senior Software Engineer | BigTech Corp | Apr 2017 - Apr 2020
+- Designed and implemented high-throughput message processing system using Kafka (10M+ events/day)
+- Built distributed caching layer using Cassandra handling petabytes of data
+- Implemented circuit breaker patterns and resilience strategies
+- Led migration of legacy systems to cloud-native architecture
+- Drove adoption of clean code principles across organization
+
+Staff Software Engineer | MidSize Systems | Jun 2014 - Mar 2017
+- Designed high-performance Java application serving millions of users
+- Built scalable data pipeline using Apache Spark for analytics
+- Implemented observability stack with ELK and Datadog
+- Contributed to development of internal frameworks and libraries
+- Mentored 5+ junior developers and interns
+
+EDUCATION
+Master of Science in Computer Science
+State University | Graduated: May 2014 | GPA: 3.9/4.0
+
+Bachelor of Science in Computer Science
+State University | Graduated: May 2012 | GPA: 3.8/4.0
+
+CERTIFICATIONS
+- AWS Solutions Architect Professional 2023
+- System Design Professional (ByteByteGo) 2022
+- Google Cloud Professional Architect 2021
+
+PUBLICATIONS & SPEAKING
+- "Designing Scalable Distributed Systems" - Published in IEEE Software Magazine
+- Speaker at QCon, JavaOne, AWS re:Invent
+- Author of technical blog with 50k+ monthly readers
+
+ACHIEVEMENTS
+- Patent holder for distributed caching algorithm (US Patent 10,123,456)
+- Architected services processing $1B+ in annual transactions
+- Led team that reduced system latency by 60% through architectural improvements
+
+EXPERTISE AREAS
+- Distributed System Design
+- High-Scale Architecture
+- Microservices Patterns
+- Technical Leadership
+- System Performance Optimization

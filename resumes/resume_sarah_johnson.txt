@@ -1,0 +1,56 @@
+SARAH JOHNSON
+sarah.j@email.com | (555) 987-6543 | linkedin.com/in/sarahjohnson | github.com/sarahjohnson
+
+PROFESSIONAL SUMMARY
+Data Science and Machine Learning specialist with 6 years of experience in building predictive models, data pipelines, and analytics solutions. Expert in Python, SQL, and ML frameworks. Proven ability to translate complex data into actionable business insights.
+
+TECHNICAL SKILLS
+Languages: Python, R, SQL, Scala, Bash
+ML/AI: TensorFlow, PyTorch, Scikit-learn, XGBoost, LightGBM
+Data: Pandas, NumPy, Spark, Hadoop, Airflow
+Visualization: Matplotlib, Seaborn, Tableau, Power BI
+Cloud: AWS (SageMaker, EC2), Google Cloud (BigQuery, Vertex AI)
+Databases: PostgreSQL, MySQL, MongoDB, Cassandra
+Tools: Jupyter, Git, MLflow, Weights & Biases
+
+PROFESSIONAL EXPERIENCE
+
+Senior Machine Learning Engineer | DataCorp AI | Feb 2021 - Present
+- Developed end-to-end ML pipeline using Python and TensorFlow for customer churn prediction (85% accuracy)
+- Implemented real-time feature engineering system using Apache Spark, processing 10M+ records daily
+- Built recommendation engine using collaborative filtering, increasing user engagement by 30%
+- Created ML monitoring dashboard with Weights & Biases, reducing model degradation incidents by 60%
+
+Data Scientist | FinanceAnalytics LLC | Jul 2018 - Jan 2021
+- Developed risk assessment models using Python and scikit-learn, improving loan approval accuracy by 22%
+- Built data pipelines using Airflow and Spark for processing financial datasets (100GB+ daily)
+- Created interactive dashboards in Tableau for C-level executives
+- Conducted A/B testing for product features, generating statistically significant improvements
+
+Junior Data Analyst | BusinessInsights Co. | Jun 2017 - Jun 2018
+- Analyzed customer behavior data using SQL and Python (Pandas)
+- Created ETL scripts for data warehousing
+- Developed RFM analysis for customer segmentation
+- Supported senior analysts with report generation and data validation
+
+EDUCATION
+Master of Science in Statistics
+State University | Graduated: May 2017 | GPA: 3.9/4.0
+
+Bachelor of Science in Mathematics
+State University | Graduated: May 2016 | GPA: 3.8/4.0
+
+CERTIFICATIONS
+- AWS Machine Learning Specialty (2022)
+- Google Cloud Professional Data Engineer (2021)
+- Data Science Professional from DataCamp
+
+PUBLISHED WORK
+- "Predictive Analytics in Finance" - Towards Data Science (Medium, 2022)
+- Contributor to scikit-learn open-source project
+- Speaker at Python Data Science Conference (2022)
+
+PROJECTS
+- Customer Churn Prediction: Built DNN model in TensorFlow achieving 87% AUC
+- Fraud Detection System: Real-time anomaly detection using PyTorch, processing 100k transactions/day
+- Time Series Forecasting: ARIMA and LSTM models for sales prediction with MAPE < 5%

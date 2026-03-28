@@ -1,0 +1,56 @@
+EMILY RODRIGUEZ
+emily.rodriguez@email.com | (555) 321-0987 | linkedin.com/in/emilyrodriguez
+
+PROFESSIONAL SUMMARY
+Full-stack web developer with 5 years of experience building responsive, user-centric web applications. Strong expertise in modern JavaScript ecosystems and Python backend development. Experienced in agile environments and collaborating with cross-functional teams.
+
+TECHNICAL SKILLS
+Frontend: HTML5, CSS3, JavaScript, TypeScript, React, Vue.js, Next.js, Tailwind CSS
+Backend: Python, JavaScript/Node.js, PHP, Java, REST APIs, GraphQL
+Frameworks: Django, Flask, Express, Fastify, Spring Boot
+Databases: PostgreSQL, MongoDB, Firebase, Redis
+Testing: Jest, Pytest, Cypress, Selenium, React Testing Library
+DevTools: Git, Webpack, Vite, Docker, GitHub, VS Code
+Cloud: Vercel, Netlify, Heroku, AWS Lambda
+
+PROFESSIONAL EXPERIENCE
+
+Senior Frontend Developer | DesignTech Studio | Aug 2021 - Present
+- Led development of React-based design system used across 5+ products
+- Built responsive web applications with React and Next.js, achieving 90+ Lighthouse scores
+- Implemented TypeScript across codebase improving code quality and reducing bugs by 45%
+- Mentored 2 junior developers on React best practices and component architecture
+- Collaborated with UX/UI team to implement pixel-perfect designs
+
+Full-Stack Developer | WebInnovate | Jan 2019 - Jul 2021
+- Developed full-stack E-commerce platform using Python/Django and React
+- Built REST APIs with Express serving 100k+ daily active users
+- Implemented authentication/authorization using JWT and OAuth2
+- Created automated tests achieving 75% code coverage
+- Optimized application performance reducing load time from 8s to 2s
+
+Junior Web Developer | CreativeWebs | Jun 2018 - Dec 2018
+- Built responsive websites using HTML5, CSS3, and JavaScript
+- Supported backend developers with API integration in Python
+- Participated in daily stand-ups and sprint planning in Agile environment
+- Maintained WordPress sites and CMS customization
+
+EDUCATION
+Bachelor of Science in Computer Science
+Tech Institute | Graduated: May 2018 | GPA: 3.7/4.0
+
+CERTIFICATIONS
+- React Advanced Patterns (Pluralsight)
+- AWS Certified Cloud Practitioner (2022)
+- Web Accessibility Specialist
+
+ACHIEVEMENTS
+- Recognized as "Developer of the Quarter" (Q2 2023)
+- Published 5+ technical articles on Medium about React patterns
+- Active contributor to open-source React projects
+- Speaker at React meetup on performance optimization
+
+PROJECTS
+- Built e-learning platform with video streaming, real-time chat, and progress tracking
+- Created design system with 100+ reusable components in React
+- Developed progressive web app (PWA) for offline-first mobile application
