@@ -347,29 +347,6 @@ pip install PyPDF2
 pip install python-docx
 ```
 
-## Demo Video Guide
-
-### What to Record (2-3 minutes)
-
-1. **Setup (15 seconds)**
-   - Show project directory structure
-   - Mention the tools and their purpose
-
-2. **Tool Demo (1 minute)**
-   - Run `python llm_file_assistant.py`
-   - Ask: "Read all resumes in the resumes folder"
-   - Show tool being called and results
-
-3. **Complex Query (1 minute)**
-   - Ask: "Find resumes mentioning Python experience"
-   - Show tool chaining (list_files → search_in_file)
-   - Show final synthesized response
-
-4. **File Creation (30 seconds)**
-   - Ask: "Create a summary of all resumes"
-   - Show write_file tool being called
-   - Verify the file was created
-
 ## Requirements.txt
 
 All dependencies:
