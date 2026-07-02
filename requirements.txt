@@ -15,3 +15,10 @@ colorama>=0.4.6
 
 # Gemini
 google-genai
+
+# RAG / Vector DB
+chromadb>=0.5.5
+
+# Notebook and analysis
+jupyter>=1.0.0
+pandas>=2.0.0

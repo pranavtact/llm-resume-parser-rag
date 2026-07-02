@@ -155,18 +155,6 @@ print(response)
 
 ## API Keys & Credentials
 
-### Getting API Keys
-
-**OpenAI:**
-1. Visit https://platform.openai.com/api-keys
-2. Create a new API key
-3. Set environment variable: `OPENAI_API_KEY`
-
-**Anthropic:**
-1. Visit https://console.anthropic.com
-2. Create a new API key
-3. Set environment variable: `ANTHROPIC_API_KEY`
-
 **Google Gemini:**
 1. Visit https://console.cloud.google.com/apis
 2. Enable the Gemini API
@@ -350,8 +338,6 @@ pip install python-docx
 ## Requirements.txt
 
 All dependencies:
-- `openai>=1.0.0` - OpenAI API client
-- `anthropic>=0.7.0` - Anthropic API client
 - `PyPDF2>=3.0.0` - PDF reading
 - `python-docx>=0.8.11` - DOCX reading
 - `python-dotenv>=1.0.0` - Environment variables
@@ -360,6 +346,59 @@ All dependencies:
 -  `google-genai` - gemini api client
 
 Note: You only need to install API clients for the models you plan to use.
+
+## Semantic Search Assignment (RAG)
+
+The repository now includes a complete semantic resume search implementation:
+
+- `resume_rag.py`:
+    - Loads resumes using existing `fs_tools` (`list_files`, `read_file`)
+    - Chunks documents by detected resume sections
+    - Extracts metadata (Name, Skills, Experience Years, Education)
+    - Generates embedding
+    - Stores vectors + metadata in ChromaDB
+- `job_matcher.py`:
+    - Accepts a job description
+    - Runs semantic search + keyword matching (hybrid)
+    - Filters candidates by must-have requirements (for example: 5+ years Python)
+    - Returns top-K matches in structured JSON format
+
+### Build the Resume Index
+
+```bash
+python resume_rag.py --resume-dir ./resumes --persist-dir ./chroma_resume_db --collection resume_chunks
+```
+
+### Run Job Matching
+
+```bash
+python job_matcher.py --jd "5+ years of Python experience with FastAPI, AWS, Docker, and SQL" --top-k 10 --persist-dir ./chroma_resume_db --collection resume_chunks
+```
+
+### Notebook
+
+- `semantic_search_experiments.ipynb` contains experiment flow for:
+    - index build
+    - retrieval evaluation (Hit@10 proxy)
+    - latency tracking
+    - result export to `outputs/job_match_results.json` and `outputs/retrieval_metrics.json`
+
+### Evaluation Report (Submission Metrics)
+
+```bash
+python evaluation_report.py --job-results outputs/job_match_results.json --retrieval-metrics outputs/retrieval_metrics.json
+```
+
+Outputs:
+- `outputs/evaluation_report.json`
+- `outputs/evaluation_report.md`
+
+This computes aggregate retrieval metrics (Hit@5, Hit@10, MRR@10) and latency stats (mean, median, p95, max).
+
+### Dataset Included
+
+- Resumes: 31 total files in `resumes/` (30+ requirement satisfied)
+- Job descriptions: 5 files in `job_descriptions/`
 
 ## Learning Objectives Achieved
 

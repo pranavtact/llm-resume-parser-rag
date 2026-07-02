@@ -1,0 +1,14 @@
+Platform / DevOps Engineer
+
+Hiring a Platform Engineer to improve CI/CD, observability, and infrastructure reliability.
+
+Must-have requirements:
+- 5+ years of DevOps or SRE experience
+- 4+ years of cloud infrastructure on AWS
+- Kubernetes, Docker, and Terraform expertise
+- CI/CD pipelines using GitHub Actions or GitLab CI
+- Monitoring with Prometheus and Grafana
+
+Preferred:
+- Python automation scripting
+- Incident management and on-call leadership

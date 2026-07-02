@@ -1,0 +1,15 @@
+Senior Full-Stack Engineer
+
+We are looking for a Senior Full-Stack Engineer to build end-to-end product features.
+
+Must-have requirements:
+- 5+ years of JavaScript or TypeScript experience
+- 4+ years of React development
+- 4+ years of Python or Node.js backend experience
+- REST API design and SQL proficiency
+- Cloud deployment experience
+
+Preferred:
+- Next.js
+- Design system ownership
+- Automated testing and performance optimization

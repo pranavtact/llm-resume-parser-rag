@@ -1,0 +1,15 @@
+Senior Machine Learning Engineer
+
+We are hiring a Senior Machine Learning Engineer to build production ML systems for personalization and forecasting.
+
+Must-have requirements:
+- 5+ years of Python experience
+- 3+ years of machine learning model development
+- Hands-on experience with TensorFlow or PyTorch
+- Strong SQL and feature engineering skills
+- Experience deploying models on AWS or GCP
+
+Preferred:
+- MLOps tooling (MLflow, Kubeflow)
+- FastAPI for model serving
+- Experience with experimentation and A/B testing

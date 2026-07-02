@@ -1,0 +1,27 @@
+Candidate 2
+candidate2@email.com | (555) 200-0002 | linkedin.com/in/candidate2
+
+PROFESSIONAL SUMMARY
+Data Scientist with 5+ years of experience building scalable systems and collaborating with cross-functional teams.
+
+TECHNICAL SKILLS
+Languages/Tools: Python, pandas, scikit-learn, TensorFlow, SQL
+
+PROFESSIONAL EXPERIENCE
+Senior Data Scientist | Example Company 2 | Jan 2021 - Present
+- Built production services and improved reliability by implementing monitoring and incident response practices.
+- Collaborated with product and design partners to deliver high-impact features.
+- Drove performance optimization and automated quality checks.
+
+Data Scientist | Previous Company 2 | Jun 2018 - Dec 2020
+- Implemented APIs, data pipelines, and automation scripts based on business requirements.
+- Improved deployment workflows and reduced release cycle times.
+
+EDUCATION
+Bachelor of Science in Computer Science
+Regional University | Graduated: 2018
+
+CERTIFICATIONS
+- Cloud Practitioner
+- Agile Project Collaboration
+

@@ -1,0 +1,27 @@
+Candidate 15
+candidate15@email.com | (555) 200-0015 | linkedin.com/in/candidate15
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 8+ years of experience building scalable systems and collaborating with cross-functional teams.
+
+TECHNICAL SKILLS
+Languages/Tools: Azure, Terraform, Kubernetes, Bash, Python
+
+PROFESSIONAL EXPERIENCE
+Senior Cloud Engineer | Example Company 15 | Jan 2021 - Present
+- Built production services and improved reliability by implementing monitoring and incident response practices.
+- Collaborated with product and design partners to deliver high-impact features.
+- Drove performance optimization and automated quality checks.
+
+Cloud Engineer | Previous Company 15 | Jun 2018 - Dec 2020
+- Implemented APIs, data pipelines, and automation scripts based on business requirements.
+- Improved deployment workflows and reduced release cycle times.
+
+EDUCATION
+Bachelor of Science in Computer Science
+Regional University | Graduated: 2018
+
+CERTIFICATIONS
+- Cloud Practitioner
+- Agile Project Collaboration
+

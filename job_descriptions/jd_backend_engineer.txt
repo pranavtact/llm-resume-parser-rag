@@ -1,0 +1,14 @@
+Senior Backend Engineer
+
+We need a Senior Backend Engineer to design and scale cloud-native APIs and event-driven services.
+
+Must-have requirements:
+- 5+ years of Python experience
+- 4+ years of backend API development
+- Experience with FastAPI or Django
+- Strong PostgreSQL and Redis skills
+- Kubernetes and Docker production experience
+
+Preferred:
+- Kafka or RabbitMQ
+- Terraform and CI/CD ownership

@@ -1,0 +1,27 @@
+Candidate 5
+candidate5@email.com | (555) 200-0005 | linkedin.com/in/candidate5
+
+PROFESSIONAL SUMMARY
+Full Stack Engineer with 8+ years of experience building scalable systems and collaborating with cross-functional teams.
+
+TECHNICAL SKILLS
+Languages/Tools: Python, FastAPI, Terraform, CI/CD, Linux
+
+PROFESSIONAL EXPERIENCE
+Senior Full Stack Engineer | Example Company 5 | Jan 2021 - Present
+- Built production services and improved reliability by implementing monitoring and incident response practices.
+- Collaborated with product and design partners to deliver high-impact features.
+- Drove performance optimization and automated quality checks.
+
+Full Stack Engineer | Previous Company 5 | Jun 2018 - Dec 2020
+- Implemented APIs, data pipelines, and automation scripts based on business requirements.
+- Improved deployment workflows and reduced release cycle times.
+
+EDUCATION
+Bachelor of Science in Computer Science
+Regional University | Graduated: 2018
+
+CERTIFICATIONS
+- Cloud Practitioner
+- Agile Project Collaboration
+

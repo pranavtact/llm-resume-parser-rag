@@ -1,0 +1,14 @@
+Lead Data Scientist
+
+Looking for a Lead Data Scientist to drive statistical modeling, experiment design, and decision intelligence.
+
+Must-have requirements:
+- 6+ years of Python experience
+- 4+ years of data science experience
+- Strong background in statistics and hypothesis testing
+- Experience with pandas, scikit-learn, and SQL
+- Proven communication with product and business stakeholders
+
+Preferred:
+- NLP experience
+- Experience with Airflow and cloud data platforms
